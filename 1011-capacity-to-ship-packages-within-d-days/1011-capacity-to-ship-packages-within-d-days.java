@@ -1,32 +1,31 @@
 class Solution {
     public int shipWithinDays(int[] weights, int days) {
-        int low=0;
-        int high =0;
-        for(int wt : weights){
-            low = Math.max(low,wt);
-            high +=wt;
+        int low =0;
+        int high = 0;
+        for(int w:weights){
+            low = Math.max(low,w);
+            high +=w;
         }
-        while (low < high) {
-        int mid = low + (high - low) / 2;
-        if (help(weights, days, mid)) {
-            high = mid;
-        } else {
-            low = mid + 1;
+        while(low<=high){
+            int mid = low+(high-low)/2;
+            if(ship(weights,mid,days)){
+                high=mid-1;
+            }else{
+                low=mid+1;
+            }
         }
+        return low;
     }
-    return low;
-
-    }
-    private boolean help(int[] weights,int days, int cap){
-    int d=1;
-    int curr =0;
-    for(int w:weights){
-        if(curr+w>cap){
-            d++;
-            curr=0;
+    public boolean ship(int[] weights,int mid, int days){
+        int day =1;
+        int currwt=0;
+        for(int i=0;i<weights.length;i++){
+            if(currwt+weights[i]>mid){
+                day++;
+                currwt=0;
+            }
+            currwt+=weights[i];
         }
-        curr+=w;
+        return day<=days;
     }
-    return d<=days;
-}
 }
