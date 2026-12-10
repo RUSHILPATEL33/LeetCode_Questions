@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1552-magnetic-force-between-two-balls](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/1552-magnetic-force-between-two-balls) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2064-minimized-maximum-of-products-distributed-to-any-store](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/2064-minimized-maximum-of-products-distributed-to-any-store) |
+| [2653-sliding-subarray-beauty](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/2653-sliding-subarray-beauty) |
 ## Binary Search
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/1679-max-number-of-k-sum-pairs) |
+| [2653-sliding-subarray-beauty](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/2653-sliding-subarray-beauty) |
 ## Two Pointers
 |  |
 | ------- |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0438-find-all-anagrams-in-a-string](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0438-find-all-anagrams-in-a-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [2653-sliding-subarray-beauty](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/2653-sliding-subarray-beauty) |
 ## Linked List
 |  |
 | ------- |
