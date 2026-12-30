@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0209-minimum-size-subarray-sum](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0209-minimum-size-subarray-sum) |
+| [0216-combination-sum-iii](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0216-combination-sum-iii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0410-split-array-largest-sum](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0410-split-array-largest-sum) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0040-combination-sum-ii](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0078-subsets) |
+| [0216-combination-sum-iii](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0216-combination-sum-iii) |
 ## Bit Manipulation
 |  |
 | ------- |
