@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0004-median-of-two-sorted-arrays) |
 | [0040-combination-sum-ii](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0046-permutations) |
 | [0074-search-a-2d-matrix](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0078-subsets) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0040-combination-sum-ii](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0078-subsets) |
 | [0216-combination-sum-iii](https://github.com/RUSHILPATEL33/LeetCode_Questions/tree/master/0216-combination-sum-iii) |
 ## Bit Manipulation
